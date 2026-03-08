@@ -1,0 +1,147 @@
+.product-container {
+  background-color: rgb(255, 255, 255);
+  border-radius: 0px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  /* רוחב רחב יותר */
+  height: 380px;
+  /* גובה נמוך יותר */
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin: 15px;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* מסדר את התוכן באופן אנכי */
+}
+
+/* תמונה */
+.product-container img {
+  width: 200px;
+  height: 100px;
+  /* object-fit: cover;  התמונה לא תתאים את עצמה לגודל */
+  border-radius: 0px;
+  /* margin-bottom: 15px; */
+  border: 0.5px solid #333;  /*מסגרת לתמונה */
+  display: inline-block;
+  position: relative;
+ }
+
+ .img-icon{
+  border: none;  /*ללא מסגרת לתמונה */
+
+ }
+
+
+/* שם המוצר */
+.product-container h1 {
+  font-size: 1.3rem;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* מחיר המוצר */
+.product-container .price {
+  font-size: 1.2rem;
+  color: #4CAF50;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+/* תיאור המוצר */
+.product-container .description {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 10px;
+  height: 50px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* הגדרת שורת כפתורים */
+.product-container .buttons-container {
+  display: flex;
+  justify-content: space-between;
+  /* מסדר את הכפתורים בשורה */
+  gap: 10px;
+  width: 100%;
+}
+
+/* כפתור "פרטים נוספים" */
+.product-container .details-btn {
+  background: linear-gradient(45deg, #20201f, #4a4947);
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 0px;
+  flex: 1;
+  /* עושה את הכפתור צמוד לרוחב */
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.product-container .details-btn:hover {
+  background: linear-gradient(45deg, #1911ef, #3c416d);
+  transform: scale(1.05);
+}
+
+/* כפתור "הוסף לעגלה" */
+.product-container .abc-btn {
+  background: linear-gradient(to right, #b07800, #f1c54b);
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  flex: 1;
+  /* עושה את הכפתור צמוד לרוחב */
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.product-container .abc-btn:hover {
+  background: linear-gradient(to right, #f1c54b, #b07800);
+  transform: scale(1.05);
+}
+
+/* אייקון בתוך כפתור הוספה לעגלה */
+.product-container .abc-btn img {
+  margin-right: 8px;
+}
+
+/* מותאם למובייל */
+@media (max-width: 768px) {
+  .product-container {
+    width: 100%;
+    margin: 10px;
+    height: auto;
+    /* נותן גובה אוטומטי במסכים קטנים */
+  }
+
+  .product-container img {
+    height: 220px;
+    /* גובה ממוצע שמתאים למובייל */
+  }
+
+  /* שינוי רוחב הכפתורים במובייל */
+  .product-container .buttons-container {
+    flex-direction: column;
+    /* הכפתורים במובייל יהיו בעמודה */
+  }
+
+  .product-container .details-btn,
+  .product-container .abc-btn {
+    width: 100%;
+    /* כל כפתור יתפוס את כל הרוחב במובייל */
+  }
+} 
